@@ -77,7 +77,7 @@ deployment_groups:
       mount_options: "rw"           # Allows customizing mount options for special workloads
       protocols: ["NFSV3","NFSV4"]  # List of protocols. ["NFSV3], ["NFSv4] or ["NFSV3, "NFSV4"]
       region: $(vars.region)
-      unix_permissions: "0777"
+      unix_permissions: "0755"
 
   - id: h4d_startup
     source: modules/scripts/startup-script
